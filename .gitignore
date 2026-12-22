@@ -1,0 +1,39 @@
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+build/
+bin/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Large raw generated datasets (>50 MB)
+# Keep generation scripts and small sample CSVs committed
+data/*_full.csv
+data/large_*.csv
+*.tmp
+*.bak
+
+# Report LaTeX auxiliary files (keep final PDF)
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
