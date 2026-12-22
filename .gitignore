@@ -28,6 +28,7 @@ venv/
 # Keep generation scripts and small sample CSVs committed
 data/*_full.csv
 data/large_*.csv
+data/psl_balls_*.csv
 *.tmp
 *.bak
 
