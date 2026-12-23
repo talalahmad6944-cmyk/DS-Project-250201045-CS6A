@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="680" height="230" rx="8" fill="#ffffff" stroke="#d8dee9" stroke-width="1"/>
+<text x="340" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">Hash Table Collisions vs. Prime Table Size (N = 100,000)</text>
+<line x1="70" y1="188" x2="650" y2="188" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="192" text-anchor="end" font-size="10" fill="#475569">0</text>
+<line x1="70" y1="150" x2="650" y2="150" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="154" text-anchor="end" font-size="10" fill="#475569">25k</text>
+<line x1="70" y1="112" x2="650" y2="112" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="116" text-anchor="end" font-size="10" fill="#475569">50k</text>
+<line x1="70" y1="74" x2="650" y2="74" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="78" text-anchor="end" font-size="10" fill="#475569">75k</text>
+<line x1="70" y1="36" x2="650" y2="36" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="40" text-anchor="end" font-size="10" fill="#475569">100k</text>
+<line x1="70" y1="36" x2="70" y2="188" stroke="#64748b" stroke-width="1.2"/>
+<line x1="70" y1="188" x2="650" y2="188" stroke="#64748b" stroke-width="1.2"/>
+<rect x="107.5" y="51.2106" width="70" height="136.789" rx="4" fill="#059669"/>
+<text x="142.5" y="46.2106" text-anchor="middle" font-size="10" font-weight="700" fill="#065f46">89993 (max=10)</text>
+<text x="142.5" y="204" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">10007</text>
+<text x="142.5" y="218" text-anchor="middle" font-size="9.5" fill="#64748b">alpha=10.0</text>
+<rect x="252.5" y="74.0198" width="70" height="113.98" rx="4" fill="#059669"/>
+<text x="287.5" y="69.0198" text-anchor="middle" font-size="10" font-weight="700" fill="#065f46">74987 (max=4)</text>
+<text x="287.5" y="204" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">25013</text>
+<text x="287.5" y="218" text-anchor="middle" font-size="9.5" fill="#64748b">alpha=4.0</text>
+<rect x="397.5" y="112.032" width="70" height="75.9681" rx="4" fill="#059669"/>
+<text x="432.5" y="107.032" text-anchor="middle" font-size="10" font-weight="700" fill="#065f46">49979 (max=2)</text>
+<text x="432.5" y="204" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">50021</text>
+<text x="432.5" y="218" text-anchor="middle" font-size="9.5" fill="#64748b">alpha=2.0</text>
+<rect x="542.5" y="186" width="70" height="2" rx="4" fill="#059669"/>
+<text x="577.5" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#065f46">0 (max=1)</text>
+<text x="577.5" y="204" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">100003</text>
+<text x="577.5" y="218" text-anchor="middle" font-size="9.5" fill="#64748b">alpha=1.0</text>
+<text transform="rotate(-90 16 112)" x="16" y="112" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Collisions</text>
+</svg>
